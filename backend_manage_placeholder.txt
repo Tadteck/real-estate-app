@@ -1,0 +1,1 @@
+This file can be deleted; the Django project is now set up.
